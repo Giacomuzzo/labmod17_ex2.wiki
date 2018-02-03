@@ -1,5 +1,3 @@
-# Barilotto femmina_100505
-
 ## Forma di base
 Partendo da questa foto di riferimento, ho iniziato a modellare il componente creando un cilindro di 8 lati.
 
